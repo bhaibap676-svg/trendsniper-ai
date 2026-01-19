@@ -1,0 +1,2 @@
+# trendsniper-ai
+business
